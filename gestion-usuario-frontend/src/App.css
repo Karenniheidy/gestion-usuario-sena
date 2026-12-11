@@ -1,0 +1,329 @@
+/* ==========================================================
+   Tema general · Plataforma Académica SENA
+   Bootstrap 5 + estos estilos. Colores institucionales.
+   ========================================================== */
+
+:root {
+  --sena-azul: #00304d;
+  --sena-azul-claro: #00527f;
+  --sena-verde: #007832;
+  --sena-verde-oscuro: #005c25;
+  --sena-verde-suave: #e8f5ee;
+  --fondo: #f3f6f8;
+  --texto: #1f2d3a;
+  --texto-suave: #6b7b8a;
+  --borde: #e3e9ef;
+  --radio: 14px;
+  --sombra: 0 10px 30px rgba(0, 48, 77, 0.08);
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+/* Colores base (se mantienen por compatibilidad) */
+.azulSena {
+  background-color: var(--sena-azul);
+}
+
+.verdeSena {
+  background-color: var(--sena-verde);
+}
+
+/* ---------- Botones y campos ---------- */
+.btn-sena {
+  background-color: var(--sena-verde);
+  border-color: var(--sena-verde);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 0.65rem 1rem;
+}
+
+.btn-sena:hover,
+.btn-sena:focus {
+  background-color: var(--sena-verde-oscuro);
+  border-color: var(--sena-verde-oscuro);
+  color: #fff;
+}
+
+.btn-sena:disabled {
+  background-color: #7fb89a;
+  border-color: #7fb89a;
+}
+
+.form-control,
+.form-select {
+  border-radius: 10px;
+  border-color: #d5dde5;
+  padding: 0.6rem 0.8rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--sena-verde);
+  box-shadow: 0 0 0 0.2rem rgba(0, 120, 50, 0.15);
+}
+
+.form-label {
+  font-size: 0.92rem;
+  color: var(--texto);
+}
+
+/* ---------- Navbar institucional ---------- */
+.navbar-sena {
+  background: linear-gradient(90deg, var(--sena-azul), var(--sena-azul-claro));
+}
+
+.navbar-sena .navbar-brand {
+  letter-spacing: 0.2px;
+}
+
+/* ---------- Pantalla de acceso (login, registro, etc.) ---------- */
+.auth-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-main {
+  flex: 1;
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.auth-hero {
+  position: relative;
+  border-radius: var(--radio);
+  overflow: hidden;
+  min-height: 460px;
+  box-shadow: var(--sombra);
+}
+
+.auth-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.auth-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 48, 77, 0.05) 30%, rgba(0, 48, 77, 0.9));
+}
+
+.auth-hero__texto {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 2rem;
+  color: #fff;
+  z-index: 1;
+}
+
+.auth-hero__texto h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.auth-card {
+  background: #fff;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  overflow: hidden;
+}
+
+.auth-card__header {
+  background: linear-gradient(135deg, var(--sena-verde), var(--sena-verde-oscuro));
+  color: #fff;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.auth-card__header h4 {
+  margin: 0;
+  font-weight: 700;
+}
+
+.auth-card__body {
+  padding: 2rem;
+}
+
+.auth-card__footer {
+  background: #fafbfc;
+  border-top: 1px solid var(--borde);
+  padding: 1rem 1.5rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.auth-card__footer a {
+  color: var(--sena-verde);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-card__footer a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Pie de página institucional ---------- */
+.footer-sena {
+  background: #fff;
+  border-top: 1px solid var(--borde);
+  color: var(--texto-suave);
+  font-size: 0.85rem;
+  padding: 1rem 0;
+}
+
+/* ---------- Paneles (aprendiz e instructor) ---------- */
+.panel-navbar {
+  background: linear-gradient(90deg, var(--sena-azul), var(--sena-azul-claro));
+}
+
+.panel-sidebar {
+  background: #fff;
+  border-right: 1px solid var(--borde);
+  min-height: calc(100vh - 56px);
+}
+
+.panel-sidebar__titulo {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--texto-suave);
+  margin-bottom: 0.75rem;
+}
+
+.panel-link {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 0.9rem;
+  border-radius: 10px;
+  color: var(--texto);
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.15s ease;
+}
+
+.panel-link:hover {
+  background: var(--sena-verde-suave);
+  color: var(--sena-verde-oscuro);
+}
+
+.panel-link.active {
+  background: var(--sena-verde);
+  color: #fff;
+}
+
+.panel-link.inactivo {
+  color: #9aa7b4;
+  cursor: default;
+}
+
+.panel-link.inactivo:hover {
+  background: transparent;
+  color: #9aa7b4;
+}
+
+.panel-contenido {
+  background: var(--fondo);
+  min-height: calc(100vh - 56px);
+}
+
+.avatar-panel {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+}
+
+/* ---------- Bloques de contenido ---------- */
+.saludo {
+  background: linear-gradient(135deg, var(--sena-azul), var(--sena-azul-claro));
+  color: #fff;
+  border-radius: var(--radio);
+  padding: 2rem;
+  box-shadow: var(--sombra);
+}
+
+.saludo h3 {
+  font-weight: 700;
+}
+
+.tarjeta-stat {
+  background: #fff;
+  border-radius: var(--radio);
+  padding: 1.25rem;
+  box-shadow: var(--sombra);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  height: 100%;
+}
+
+.tarjeta-stat__icono {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 1.4rem;
+  background: var(--sena-verde-suave);
+  color: var(--sena-verde);
+  flex-shrink: 0;
+}
+
+.tarjeta-stat__icono.azul {
+  background: #e6eff5;
+  color: var(--sena-azul);
+}
+
+.tarjeta-stat__etiqueta {
+  font-size: 0.8rem;
+  color: var(--texto-suave);
+  margin: 0;
+}
+
+.tarjeta-stat__valor {
+  font-weight: 700;
+  margin: 0;
+  word-break: break-word;
+}
+
+.tarjeta-seccion {
+  background: #fff;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  overflow: hidden;
+}
+
+.tarjeta-seccion__titulo {
+  padding: 1rem 1.25rem;
+  font-weight: 600;
+  border-bottom: 1px solid var(--borde);
+}
+
+.token-caja {
+  font-family: Consolas, monospace;
+  font-size: 0.8rem;
+  background: #f5f7f9;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  word-break: break-all;
+  display: block;
+}
+
+.badge-estado {
+  font-size: 0.8rem;
+  padding: 0.4em 0.75em;
+  border-radius: 999px;
+}
