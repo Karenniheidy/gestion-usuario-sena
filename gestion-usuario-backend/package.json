@@ -1,0 +1,10 @@
+{
+  "name": "gestion-usuario-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API Flask para la gestión de usuarios (aprendices e instructores)",
+  "scripts": {
+    "instalar": "python -m pip install -r requirements.txt",
+    "start": "python app.py"
+  }
+}
